@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BIG PEPPER — специи и приправы</title>
+<meta name="description" content="BIG PEPPER — казахстанский бренд специй и приправ. Смешиваем и фасуем в Алматы. 37 вкусов в дой-паке с зип-локом.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top">BIG <b>PEPPER</b></a>
+  <ul><li><a href="#about">О бренде</a></li><li><a href="#range">Вкусы</a></li><li><a href="#buy">Где купить</a></li><li><a href="#contacts">Контакты</a></li></ul>
+  <a class="btn" href="#buy">Купить</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="glow"></div><div class="wrap">
+  <div>
+    <h1>Яркий вкус <span>против пресной еды</span></h1>
+    <p>BIG PEPPER — казахстанский бренд специй и приправ. Смешиваем по своим рецептам и фасуем в своём цехе в Алматы. Копчёную серию коптим сами: холодное копчение на дубовой щепе больше 24 часов.</p>
+    <div class="cta"><a class="btn" href="#buy">Где купить</a><a class="btn ghost" href="#range">Смотреть вкусы</a></div>
+  </div>
+  <figure><img src="img/BPD100002.webp" alt="Паприка копчёная молотая BIG PEPPER на кухонном столе" width="600" height="800"></figure>
+</div></header>
+
+<div class="tick" aria-hidden="true"><div id="tick"></div></div>
+
+<section class="band" id="about"><div class="wrap">
+  <h2>Ничего лишнего</h2>
+  <div class="facts">
+    <div class="fact"><h3>Без добавок</h3><p>Без усилителей вкуса, ароматизаторов, сахара и ГМО.</p></div>
+    <div class="fact"><h3>Свежий помол</h3><p>Мелем небольшими партиями. Специи, а не пыль.</p></div>
+    <div class="fact"><h3>Зип-лок</h3><p>Дой-пак с застёжкой: аромат держится и после вскрытия.</p></div>
+    <div class="fact"><h3>Настоящее копчение</h3><p>Дубовая щепа, больше 24 часов, без жидкого дыма.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="range" style="padding-top:0"><div class="wrap">
+  <h2>37 вкусов</h2>
+  <div class="grid" id="grid"></div>
+  <p class="note">Паприка, перцы, чеснок, копчёные соли, травы, приправы к блюдам и смеси народов мира. Также наборы 1+1, подарочные наборы и фирменная мельница.</p>
+</div></section>
+
+<section class="band" id="buy" style="padding-top:0"><div class="wrap">
+  <h2>Где купить</h2>
+  <div class="shops">
+    <a href="https://kaspi.kz/shop/search/?text=big%20pepper" rel="noopener">Kaspi Магазин <span>→</span></a>
+    <a href="https://www.ozon.ru/search/?text=big+pepper" rel="noopener">Ozon <span>→</span></a>
+    <a href="https://www.wildberries.ru/catalog/0/search.aspx?search=big%20pepper" rel="noopener">Wildberries <span>→</span></a>
+    <a href="https://www.flip.kz/search?search=big+pepper" rel="noopener">Flip <span>→</span></a>
+  </div>
+</div></section>
+
+<section class="band" id="contacts" style="padding-top:0"><div class="wrap">
+  <h2>Контакты</h2>
+  <div class="contact">
+    <div class="fact"><h3>Заказ по Алматы</h3><p>WhatsApp: <a href="https://wa.me/77081293839">+7 (708) 129-38-39</a></p></div>
+    <div class="fact"><h3>Оптом</h3><p>Магазинам и дистрибьюторам по Казахстану. Пишите в WhatsApp.</p></div>
+    <div class="fact"><h3>Изготовитель</h3><p>ИП Краснобриж Н. А., г. Алматы, Казахстан</p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© 2026 BIG PEPPER. Алматы, Казахстан.</span>
+  <span><a href="privacy.html">Политика конфиденциальности / Privacy Policy</a> · <a href="terms.html">Условия использования / Terms of Service</a></span>
+</div></footer>
+
+<script>
+{
+const P=[['BPD100002','Паприка копчёная','110 г'],['BPD100001','Паприка сладкая','110 г'],['BPD100004','Перец чёрный молотый','90 г'],['BPD100005','Прованские травы','70 г'],['BPD100014','Для шашлыка и гриля','90 г'],['BPD100016','Приправа для плова','90 г'],['BPD100023','Соль гималайская копчёная','110 г'],['BPD100021','Аджика абхазская','110 г']];
+document.getElementById('grid').innerHTML=P.map(([a,n,w])=>`<article class="card"><img src="img/${a}.webp" alt="${n} BIG PEPPER" loading="lazy" width="600" height="800"><div><h3>${n}</h3><small>${w}</small></div></article>`).join('');
+const T=['Паприка копчёная','Свежий помол','Специи, а не пыль','37 вкусов','Холодное копчение','Зип-лок'];
+document.getElementById('tick').innerHTML=[...T,...T].map(t=>`<span>${t}</span>`).join('');
+}
+</script>
+</body>
+</html>
